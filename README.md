@@ -7,6 +7,6 @@
 </head>
 <body>
     <h1>Hello World!</h1>
-    <p>My website is live on GitHub Pages.</p>
+    <h2>ALL GLORY TO GOD</h2>
 </body>
 </html>
